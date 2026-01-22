@@ -1,0 +1,440 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.deal-container {
+
+    background-color: #f5f7fa;
+    background-size: cover;
+}
+
+.deal-title1 {
+
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.deal-card {
+
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+.deal-heading {
+
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.offer-image {
+
+    border-radius: 22px;
+    width: 100%;
+    padding: 10px;
+}
+
+.deal-description {
+
+    color: #1f2933;
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: 200;
+}
+
+.deal-card-footer {
+
+    color: #ff9f00;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.deal-image1 {
+
+    border-radius: 24px;
+    padding: 15px;
+}
+
+.Logo-img {
+
+    height: 50px;
+    width: 150px;
+}
+
+#nav-item1 {
+    color: black;
+}
+
+#nav-item2 {
+    color: black;
+}
+
+#nav-item3 {
+    color: black;
+}
+
+#nav-item4 {
+    color: black;
+}
+
+
+.header-container {
+
+    background-color: #ffffff;
+    background-size: cover;
+    width: 100%;
+}
+
+.header-title1 {
+
+    color: #183b56;
+    font-size: 45px;
+    font-family: "Roboto";
+    font-weight: 800;
+}
+
+.header-description1 {
+
+    color: #616c7c;
+    font-size: 24px;
+    font-family: "Roboto";
+    font-weight: 100;
+}
+
+.header-card {
+
+    text-align: center;
+    padding: 25px;
+
+}
+
+.header-image {
+
+    height: 150px;
+    width: 150px;
+}
+
+.header-title2 {
+
+    color: #1f2933;
+    font-size: 22px;
+    font-family: "Roboto";
+    font-weight: 500;
+}
+
+.header-description2 {
+
+    color: #7b8794;
+    font-size: 18px;
+    font-family: "Roboto";
+    font-weight: 100;
+}
+
+.product-container {
+
+    background-color: #ffffff;
+    background-size: cover;
+}
+
+.product-title1 {
+
+    color: #183b56;
+    font-family: "Roboto";
+    font-weight: 800;
+    font-size: 34px;
+}
+
+.product-card1 {
+
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/ecommerce-products-laptops-bg.png");
+    background-size: cover;
+    border-radius: 8px;
+    height: 350px;
+    width: 350px;
+    width: 100%;
+}
+
+.product-title2 {
+
+    color: #ffffff;
+    font-family: "Roboto";
+    font-weight: 800;
+    font-size: 32px;
+}
+
+.product-description {
+
+    color: #ffffff;
+    font-family: "Roboto";
+    font-weight: normal;
+    font-size: 18px;
+}
+
+.product-list {
+    list-style-type: none;
+    margin-top: 20px;
+    padding-left: 0px;
+}
+
+.modal-item {
+
+    font-family: "Roboto";
+    font-weight: 100;
+    font-size: 16px;
+}
+
+.modal-span {
+
+    color: #323f4b;
+    font-family: "Roboto";
+    font-weight: 600;
+    font-size: 18px;
+}
+
+#modal-description1 {
+
+    font-family: "Roboto";
+    font-weight: 100;
+    font-size: 16px;
+}
+
+.product-button {
+
+    height: 45px;
+    width: 138px;
+    color: #ff9f00;
+    background-color: #ffffff;
+    font-family: "Roboto";
+    font-weight: 100;
+    font-size: 16px;
+    border-radius: 26px;
+    border-width: 0px;
+}
+
+.product-button1 {
+
+    height: 45px;
+    width: 100px;
+    background-color: #ffffff;
+    font-family: "Roboto";
+    font-weight: 100;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.product-card2 {
+
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/ecommerce-products-headphones-bg.png");
+    background-size: cover;
+    border-radius: 8px;
+    height: 350px;
+    width: 350px;
+    width: 100%;
+}
+
+.product-footer {
+    color: #ff9f00;
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 18px;
+
+}
+
+.offers-container {
+
+    background-image: linear-gradient(to right, #f49541, #dd5d97);
+    background-size: cover;
+    width: 100%;
+}
+
+.offers-img1 {
+
+    width: 100%;
+    margin-top: 15px;
+}
+
+.offers-title1 {
+
+    font-family: "Bree Serif";
+    color: #ad2167;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.offers-description {
+
+    font-family: "Roboto";
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 200;
+}
+
+.offers-span {
+
+    font-family: "Roboto";
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.offers-img2 {
+
+
+    width: 100%;
+
+}
+
+.offers-img {
+
+
+    width: 100%;
+    margin-top: 15px;
+}
+
+
+.blogs-container {
+    background-color: #ffffff;
+    background-size: cover;
+}
+
+.blogs-title1 {
+
+    color: #183b56;
+    font-family: "Roboto";
+    font-weight: 800;
+}
+
+.blogs-description1 {
+
+    color: #959ead;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: normal;
+
+}
+
+.blogs-title2 {
+
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.blogs-description2 {
+
+    color: #959ead;
+    font-family: "Roboto";
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.blogs-link {
+
+    color: #ff9f00;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+.contact-container {
+
+    background-color: #f5f7fa;
+    background-size: cover;
+}
+
+.contact-heading {
+
+    font-family: "Roboto";
+    font-weight: 800;
+    font-size: 32px;
+    color: #183b56;
+}
+
+.contact-button {
+
+    height: 40px;
+    width: 138px;
+    border-style: solid;
+    border-color: #ff9f00;
+    background-color: transparent;
+    font-family: "Roboto";
+    font-weight: 500;
+    color: #ff9f00;
+}
+
+
+.footer-container {
+
+    background-color: #0d2436;
+    background-size: cover;
+}
+
+.footer-image {
+
+    height: 60px;
+    width: 180px;
+}
+
+.footer-icon-card {
+
+    margin-top: 15px;
+    border-radius: 50px;
+    height: 50px;
+    width: 50px;
+    background-color: #152c3e;
+    padding-left: 14px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    padding-right: 14px;
+}
+
+.footer-icon {
+
+    font-size: 24px;
+    color: #5a7184;
+}
+
+.footer-description {
+
+    margin-top: 15px;
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 20px;
+    color: #959ead;
+}
+
+.footer-title2 {
+
+    font-family: "Roboto";
+    font-weight: 600;
+    font-size: 20px;
+    color: #5a7184;
+
+}
+
+.footer-list {
+
+    list-style-type: none;
+    padding-left: 0px;
+}
+
+.footer-list-icon {
+
+    font-family: "Roboto";
+    font-weight: 200;
+    font-size: 18px;
+    color: #5a7184;
+    margin-top: 10px;
+}
+
+.footer-hori {
+
+    background-color: #5a7184;
+    width: 100%;
+    border-width: 2px;
+}
